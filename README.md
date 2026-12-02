@@ -325,6 +325,7 @@
 | [0844-backspace-string-compare](https://github.com/amitx231/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1143-longest-common-subsequence](https://github.com/amitx231/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/amitx231/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [2810-faulty-keyboard](https://github.com/amitx231/LeetCode/tree/master/2810-faulty-keyboard) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -407,6 +408,7 @@
 | [0867-transpose-matrix](https://github.com/amitx231/LeetCode/tree/master/0867-transpose-matrix) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/amitx231/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/amitx231/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2810-faulty-keyboard](https://github.com/amitx231/LeetCode/tree/master/2810-faulty-keyboard) |
 ## Number Theory
 |  |
 | ------- |
