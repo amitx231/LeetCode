@@ -7,7 +7,7 @@ public:
             if(ch=='i')
                 reverse(ans.begin(),ans.end());
             else
-                ans+=ch;
+                ans.push_back(ch);
         }
         return ans;
     }
