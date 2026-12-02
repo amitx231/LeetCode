@@ -290,6 +290,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/amitx231/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/amitx231/LeetCode/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/amitx231/LeetCode/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/amitx231/LeetCode/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -304,6 +305,7 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/amitx231/LeetCode/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/amitx231/LeetCode/tree/master/0933-number-of-recent-calls) |
 ## Memoization
 |  |
 | ------- |
@@ -420,6 +422,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/amitx231/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/amitx231/LeetCode/tree/master/0622-design-circular-queue) |
 | [0649-dota2-senate](https://github.com/amitx231/LeetCode/tree/master/0649-dota2-senate) |
+| [0933-number-of-recent-calls](https://github.com/amitx231/LeetCode/tree/master/0933-number-of-recent-calls) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/amitx231/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/amitx231/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Backtracking
