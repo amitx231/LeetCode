@@ -1,0 +1,30 @@
+class Solution {
+public:
+    vector<vector<int>> insert(vector<vector<int>>& intervals, vector<int>& newInterval) {
+        vector<vector<int>>ans;
+        int i = 0;
+        int n = intervals.size();
+        int start = newInterval[0];
+        int end = newInterval[1];
+        // add intervals before newInterval
+        while(i<n && intervals[i][1]<start)
+            ans.push_back(intervals[i++]);
+
+        // merge overlapping intervals
+        while(i<n && intervals[i][0]<=end)
+        {
+            start = min(start, intervals[i][0]);
+            end = max(end, intervals[i][1]);
+            i++;
+        }
+        // add merged interval
+        ans.push_back({start,end});
+
+        // add remaining intervals after merging
+        while(i<n)
+            ans.push_back(intervals[i++]);
+        
+        return ans;
+
+    }
+};
