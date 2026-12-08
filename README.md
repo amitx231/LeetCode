@@ -193,6 +193,7 @@
 | [0950-reveal-cards-in-increasing-order](https://github.com/amitx231/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0969-pancake-sorting](https://github.com/amitx231/LeetCode/tree/master/0969-pancake-sorting) |
 | [0986-interval-list-intersections](https://github.com/amitx231/LeetCode/tree/master/0986-interval-list-intersections) |
+| [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
 | [1094-car-pooling](https://github.com/amitx231/LeetCode/tree/master/1094-car-pooling) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/amitx231/LeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/amitx231/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -257,6 +258,7 @@
 | [0213-house-robber-ii](https://github.com/amitx231/LeetCode/tree/master/0213-house-robber-ii) |
 | [0435-non-overlapping-intervals](https://github.com/amitx231/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/amitx231/LeetCode/tree/master/0509-fibonacci-number) |
+| [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
 | [1143-longest-common-subsequence](https://github.com/amitx231/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/amitx231/LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [3693-climbing-stairs-ii](https://github.com/amitx231/LeetCode/tree/master/3693-climbing-stairs-ii) |
@@ -268,6 +270,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/amitx231/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0649-dota2-senate](https://github.com/amitx231/LeetCode/tree/master/0649-dota2-senate) |
 | [0969-pancake-sorting](https://github.com/amitx231/LeetCode/tree/master/0969-pancake-sorting) |
+| [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/amitx231/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Geometry
 |  |
