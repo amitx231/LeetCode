@@ -199,6 +199,7 @@
 | [1232-check-if-it-is-a-straight-line](https://github.com/amitx231/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/amitx231/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1288-remove-covered-intervals](https://github.com/amitx231/LeetCode/tree/master/1288-remove-covered-intervals) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/amitx231/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amitx231/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/amitx231/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/amitx231/LeetCode/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
@@ -260,6 +261,7 @@
 | [0509-fibonacci-number](https://github.com/amitx231/LeetCode/tree/master/0509-fibonacci-number) |
 | [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
 | [1143-longest-common-subsequence](https://github.com/amitx231/LeetCode/tree/master/1143-longest-common-subsequence) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/amitx231/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/amitx231/LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [3693-climbing-stairs-ii](https://github.com/amitx231/LeetCode/tree/master/3693-climbing-stairs-ii) |
 ## Greedy
@@ -271,6 +273,7 @@
 | [0649-dota2-senate](https://github.com/amitx231/LeetCode/tree/master/0649-dota2-senate) |
 | [0969-pancake-sorting](https://github.com/amitx231/LeetCode/tree/master/0969-pancake-sorting) |
 | [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/amitx231/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/amitx231/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Geometry
 |  |
