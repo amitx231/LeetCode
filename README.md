@@ -126,6 +126,7 @@
 | [1288-remove-covered-intervals](https://github.com/amitx231/LeetCode/tree/master/1288-remove-covered-intervals) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amitx231/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1710-maximum-units-on-a-truck](https://github.com/amitx231/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/amitx231/LeetCode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/amitx231/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2733-neither-minimum-nor-maximum](https://github.com/amitx231/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
 ## Database
@@ -207,6 +208,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/amitx231/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1710-maximum-units-on-a-truck](https://github.com/amitx231/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/amitx231/LeetCode/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/amitx231/LeetCode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/amitx231/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2733-neither-minimum-nor-maximum](https://github.com/amitx231/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
 | [3693-climbing-stairs-ii](https://github.com/amitx231/LeetCode/tree/master/3693-climbing-stairs-ii) |
@@ -285,6 +287,7 @@
 | [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/amitx231/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1710-maximum-units-on-a-truck](https://github.com/amitx231/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/amitx231/LeetCode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/amitx231/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Geometry
 |  |
