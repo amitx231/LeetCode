@@ -78,6 +78,7 @@
 | [0812-largest-triangle-area](https://github.com/amitx231/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/amitx231/LeetCode/tree/master/0836-rectangle-overlap) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/amitx231/LeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/amitx231/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/amitx231/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/amitx231/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Divide and Conquer
@@ -206,6 +207,7 @@
 | [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
 | [1094-car-pooling](https://github.com/amitx231/LeetCode/tree/master/1094-car-pooling) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/amitx231/LeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/amitx231/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/amitx231/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/amitx231/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1288-remove-covered-intervals](https://github.com/amitx231/LeetCode/tree/master/1288-remove-covered-intervals) |
@@ -294,6 +296,7 @@
 | [0969-pancake-sorting](https://github.com/amitx231/LeetCode/tree/master/0969-pancake-sorting) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/amitx231/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1024-video-stitching](https://github.com/amitx231/LeetCode/tree/master/1024-video-stitching) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/amitx231/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/amitx231/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1710-maximum-units-on-a-truck](https://github.com/amitx231/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/amitx231/LeetCode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
