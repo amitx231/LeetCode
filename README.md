@@ -163,6 +163,7 @@
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/amitx231/LeetCode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/amitx231/LeetCode/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/amitx231/LeetCode/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/amitx231/LeetCode/tree/master/0064-minimum-path-sum) |
@@ -274,6 +275,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/amitx231/LeetCode/tree/master/0045-jump-game-ii) |
 | [0064-minimum-path-sum](https://github.com/amitx231/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/amitx231/LeetCode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/amitx231/LeetCode/tree/master/0139-word-break) |
@@ -290,6 +292,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/amitx231/LeetCode/tree/master/0045-jump-game-ii) |
 | [0402-remove-k-digits](https://github.com/amitx231/LeetCode/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/amitx231/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/amitx231/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
