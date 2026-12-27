@@ -63,6 +63,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/amitx231/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/amitx231/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/amitx231/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 ## Math
 |  |
 | ------- |
@@ -96,6 +97,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/amitx231/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/amitx231/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/amitx231/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 | [1094-car-pooling](https://github.com/amitx231/LeetCode/tree/master/1094-car-pooling) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/amitx231/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Merge Sort
@@ -124,6 +126,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/amitx231/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/amitx231/LeetCode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amitx231/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 | [0646-maximum-length-of-pair-chain](https://github.com/amitx231/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0853-car-fleet](https://github.com/amitx231/LeetCode/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/amitx231/LeetCode/tree/master/0881-boats-to-save-people) |
@@ -196,6 +199,7 @@
 | [0456-132-pattern](https://github.com/amitx231/LeetCode/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amitx231/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/amitx231/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/amitx231/LeetCode/tree/master/0622-design-circular-queue) |
 | [0646-maximum-length-of-pair-chain](https://github.com/amitx231/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0682-baseball-game](https://github.com/amitx231/LeetCode/tree/master/0682-baseball-game) |
@@ -236,6 +240,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/amitx231/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/amitx231/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -306,6 +311,7 @@
 | [0435-non-overlapping-intervals](https://github.com/amitx231/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/amitx231/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/amitx231/LeetCode/tree/master/0455-assign-cookies) |
+| [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 | [0646-maximum-length-of-pair-chain](https://github.com/amitx231/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0649-dota2-senate](https://github.com/amitx231/LeetCode/tree/master/0649-dota2-senate) |
 | [0860-lemonade-change](https://github.com/amitx231/LeetCode/tree/master/0860-lemonade-change) |
