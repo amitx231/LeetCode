@@ -64,6 +64,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/amitx231/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/amitx231/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
+| [0767-reorganize-string](https://github.com/amitx231/LeetCode/tree/master/0767-reorganize-string) |
 ## Math
 |  |
 | ------- |
@@ -98,6 +99,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/amitx231/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/amitx231/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
+| [0767-reorganize-string](https://github.com/amitx231/LeetCode/tree/master/0767-reorganize-string) |
 | [1094-car-pooling](https://github.com/amitx231/LeetCode/tree/master/1094-car-pooling) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/amitx231/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Merge Sort
@@ -128,6 +130,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amitx231/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 | [0646-maximum-length-of-pair-chain](https://github.com/amitx231/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
+| [0767-reorganize-string](https://github.com/amitx231/LeetCode/tree/master/0767-reorganize-string) |
 | [0853-car-fleet](https://github.com/amitx231/LeetCode/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/amitx231/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/amitx231/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -241,6 +244,7 @@
 | [0169-majority-element](https://github.com/amitx231/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/amitx231/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
+| [0767-reorganize-string](https://github.com/amitx231/LeetCode/tree/master/0767-reorganize-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -314,6 +318,7 @@
 | [0621-task-scheduler](https://github.com/amitx231/LeetCode/tree/master/0621-task-scheduler) |
 | [0646-maximum-length-of-pair-chain](https://github.com/amitx231/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0649-dota2-senate](https://github.com/amitx231/LeetCode/tree/master/0649-dota2-senate) |
+| [0767-reorganize-string](https://github.com/amitx231/LeetCode/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/amitx231/LeetCode/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/amitx231/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/amitx231/LeetCode/tree/master/0969-pancake-sorting) |
@@ -397,6 +402,7 @@
 | [0394-decode-string](https://github.com/amitx231/LeetCode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/amitx231/LeetCode/tree/master/0402-remove-k-digits) |
 | [0649-dota2-senate](https://github.com/amitx231/LeetCode/tree/master/0649-dota2-senate) |
+| [0767-reorganize-string](https://github.com/amitx231/LeetCode/tree/master/0767-reorganize-string) |
 | [0796-rotate-string](https://github.com/amitx231/LeetCode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/amitx231/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1143-longest-common-subsequence](https://github.com/amitx231/LeetCode/tree/master/1143-longest-common-subsequence) |
